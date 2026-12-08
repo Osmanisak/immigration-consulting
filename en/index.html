@@ -4,27 +4,23 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-<title>Immigration Consulting – Your shortcut to work permits</title>
+<title>Work Permits in Denmark | Immigration Consulting</title>
 <meta name="description" content="Work permits made simple. We handle new applications and extensions—from document checks to communication with SIRI. Complete the form and we’ll get back to you.">
 <meta name="author" content="Immigration Consulting" />
 
 <!-- Canonical + hreflang -->
-<link rel="canonical" href="https://immigration-consulting.dk/en/index.html" />
-<link rel="alternate" href="https://immigration-consulting.dk/index.html" hreflang="da" />
-<link rel="alternate" href="https://immigration-consulting.dk/en/index.html" hreflang="en" />
-<link rel="alternate" href="https://immigration-consulting.dk/" hreflang="x-default" />
 
 <!-- Open Graph -->
-<meta property="og:title" content="Immigration Consulting – Your shortcut to work permits" />
+<meta property="og:title" content="Work Permits in Denmark | Immigration Consulting" />
 <meta property="og:description" content="Work permits made simple. We handle new applications and extensions—from document checks to communication with SIRI." />
 <meta property="og:type" content="website" />
-<meta property="og:url" content="https://immigration-consulting.dk/en/index.html" />
+<meta property="og:url" content="https://immigration-consulting.dk/en/" />
 <meta property="og:image" content="https://immigration-consulting.dk/og-image.jpg" />
 <meta property="og:locale" content="en_GB" />
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Immigration Consulting – Your shortcut to work permits" />
+<meta name="twitter:title" content="Work Permits in Denmark | Immigration Consulting" />
 <meta name="twitter:description" content="Work permits made simple. We handle new applications and extensions—from document checks to communication with SIRI." />
 <meta name="twitter:image" content="https://immigration-consulting.dk/og-image.jpg" />
 
@@ -51,7 +47,7 @@
   .nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
   .brand{display:flex;align-items:center;gap:12px}
   .logo{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,#eaf3ff,#eef8f5);display:grid;place-items:center;box-shadow:var(--shadow);font-weight:900;color:var(--blue)}
-  .meta h1{font-size:18px;margin:0;line-height:1;font-weight:800}
+  .meta .brand-name{font-size:18px;margin:0;line-height:1;font-weight:800}
   .tagline{font-size:13px;font-weight:700;color:var(--mint)}
 
   .desktop-links{display:none;gap:18px;align-items:center;font-weight:700}
@@ -87,7 +83,7 @@
   .slide{display:none;animation:fade .8s ease}
   .slide.active{display:block}
   @keyframes fade{from{opacity:.4} to{opacity:1}}
-  .hero h2{font-size:38px;margin:0 0 12px}
+  .hero h1{font-size:38px;margin:0 0 12px}
   .hero p{font-size:18px;margin:0 0 18px}
   .cta-white{display:inline-block;padding:12px 18px;border-radius:10px;background:#ffffff;color:#111;font-weight:800;border:none}
 
@@ -124,7 +120,7 @@
   footer{border-top:1px solid var(--line);padding:18px 20px;text-align:center;color:#64748b;font-size:14px}
 
   @media(max-width:900px){
-    .hero h2{font-size:30px}
+    .hero h1{font-size:30px}
     .points,.grid-2{grid-template-columns:1fr}
   }
   @media(min-width:900px){
@@ -135,22 +131,26 @@
 
   html{scroll-behavior:smooth}
 </style>
+<link rel="canonical" href="https://immigration-consulting.dk/en/" />
+<link rel="alternate" hreflang="da" href="https://immigration-consulting.dk/" />
+<link rel="alternate" hreflang="en" href="https://immigration-consulting.dk/en/" />
+<link rel="alternate" hreflang="x-default" href="https://immigration-consulting.dk/" />
 </head>
 <body>
 
 <header>
   <div class="nav container">
-    <a class="brand" href="/en/index.html" aria-label="Home">
+    <a class="brand" href="/en/" aria-label="Home">
       <div class="logo">IC</div>
       <div class="meta">
-        <h1>Immigration Consulting</h1>
+        <div class="brand-name">Immigration Consulting</div>
         <div class="tagline">Your shortcut to work permits</div>
       </div>
     </a>
 
     <div style="display:flex;align-items:center;gap:12px">
       <nav class="desktop-links" aria-label="Main navigation">
-        <a href="/en/index.html">Home</a>
+        <a href="/en/">Home</a>
         <a href="/en/services.html">Services</a>
         <a href="/en/about.html">About us</a>
         <a href="/en/contact.html">Contact</a>
@@ -164,8 +164,8 @@
           </svg>
         </button>
         <div class="lang-menu" role="menu">
-          <a href="/index.html">Dansk</a>
-          <a href="/en/index.html">English</a>
+          <a href="/">Dansk</a>
+          <a href="/en/">English</a>
         </div>
       </div>
 
@@ -183,7 +183,7 @@
     <button class="menu-burger" onclick="toggleDrawer(false)" aria-label="Close menu">✕</button>
   </div>
   <nav class="drawer-links">
-    <a href="/en/index.html" onclick="toggleDrawer(false)">Home</a>
+    <a href="/en/" onclick="toggleDrawer(false)">Home</a>
     <a href="/en/services.html" onclick="toggleDrawer(false)">Services</a>
     <a href="/en/about.html" onclick="toggleDrawer(false)">About us</a>
     <a href="/en/contact.html" onclick="toggleDrawer(false)">Contact</a>
@@ -195,15 +195,15 @@
     <div class="hero-inner">
       <div class="slides" id="slides">
         <div class="slide active">
-          <h2>Work permits made simple</h2>
+          <h1>Work permits made simple</h1>
           <p>We handle new applications and extensions—so you can focus on the business.</p>
         </div>
         <div class="slide">
-          <h2>Hire faster</h2>
+          <h1>Hire faster</h1>
           <p>Proactive follow-up and fewer errors—from job offer to permit.</p>
         </div>
         <div class="slide">
-          <h2>A transparent process</h2>
+          <h1>A transparent process</h1>
           <p>Clear scope, clear deliverables, regular updates—no surprises.</p>
         </div>
       </div>
