@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://immigration-consulting.dk/sitemap.xml
