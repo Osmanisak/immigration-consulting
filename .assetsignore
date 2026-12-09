@@ -8,3 +8,6 @@ netlify.toml
 **/.github/**
 **/.env*
 **/node_modules/**
+
+.wrangler/
+**/.wrangler/**
