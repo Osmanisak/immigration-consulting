@@ -145,7 +145,7 @@ document.documentElement.classList.add('js');
           successBox.scrollIntoView({behavior: reduceMotion.matches ? 'auto' : 'smooth', block: 'center'});
         }
       } else {
-        alert(isEn ? 'Something went wrong while sending. Please try again in a moment.' : 'Der skete en fejl ved afsendelse. Prøv igen om et øjeblik.');
+        alert((isEn ? 'Something went wrong while sending. Please try again in a moment.' : 'Der skete en fejl ved afsendelse. Prøv igen om et øjeblik.') + (cloudflare ? ' (HTTP ' + res.status + ')' : ''));
       }
     } catch(err){
       alert(isEn ? 'The form could not be sent right now. Check your connection and try again.' : 'Kunne ikke sende formularen lige nu. Tjek din forbindelse og prøv igen.');
