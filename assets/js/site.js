@@ -5,6 +5,19 @@ document.documentElement.classList.add('js');
   const isEn = document.documentElement.lang === 'en';
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
+  // Keep the copyright year current without changing company founding dates.
+  const updateCopyrightYear = () => {
+    const year = new Date().getFullYear();
+    document.querySelectorAll('.footer-bottom span').forEach(el => {
+      for (const node of el.childNodes) {
+        if (node.nodeType === 3) node.nodeValue = node.nodeValue.replace(/©\s*\d{4}(?=\s+Immigration Consulting)/g, '© ' + year);
+      }
+    });
+  };
+  updateCopyrightYear();
+  window.addEventListener('pageshow', updateCopyrightYear);
+  document.addEventListener('visibilitychange', updateCopyrightYear);
+
   // Header-skygge ved scroll
   const header = document.querySelector('.site-header');
   const onScroll = () => header && header.classList.toggle('scrolled', window.scrollY > 8);
@@ -71,6 +84,10 @@ document.documentElement.classList.add('js');
     };
     const update = () => {
       const max = track.scrollWidth - track.clientWidth;
+      const nav = root.querySelector('.slider-nav');
+      const progress = root.querySelector('.slider-progress');
+      if(nav) nav.hidden = max <= 4;
+      if(progress) progress.hidden = max <= 4;
       if(prev) prev.disabled = track.scrollLeft <= 4;
       if(next) next.disabled = track.scrollLeft >= max - 4;
       if(bar){
