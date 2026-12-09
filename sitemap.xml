@@ -4,71 +4,71 @@
   <url>
     <loc>https://immigration-consulting.dk/</loc>
     <xhtml:link rel="alternate" hreflang="da" href="https://immigration-consulting.dk/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://immigration-consulting.dk/en/index.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://immigration-consulting.dk/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://immigration-consulting.dk/" />
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://immigration-consulting.dk/en/index.html</loc>
+    <loc>https://immigration-consulting.dk/en/</loc>
     <xhtml:link rel="alternate" hreflang="da" href="https://immigration-consulting.dk/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://immigration-consulting.dk/en/index.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://immigration-consulting.dk/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://immigration-consulting.dk/" />
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://immigration-consulting.dk/ydelser.html</loc>
-    <xhtml:link rel="alternate" hreflang="da" href="https://immigration-consulting.dk/ydelser.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://immigration-consulting.dk/en/services.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://immigration-consulting.dk/ydelser.html" />
+    <loc>https://immigration-consulting.dk/ydelser</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://immigration-consulting.dk/ydelser" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://immigration-consulting.dk/en/services" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://immigration-consulting.dk/ydelser" />
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://immigration-consulting.dk/en/services.html</loc>
-    <xhtml:link rel="alternate" hreflang="da" href="https://immigration-consulting.dk/ydelser.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://immigration-consulting.dk/en/services.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://immigration-consulting.dk/ydelser.html" />
+    <loc>https://immigration-consulting.dk/en/services</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://immigration-consulting.dk/ydelser" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://immigration-consulting.dk/en/services" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://immigration-consulting.dk/ydelser" />
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://immigration-consulting.dk/om-os.html</loc>
-    <xhtml:link rel="alternate" hreflang="da" href="https://immigration-consulting.dk/om-os.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://immigration-consulting.dk/en/about.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://immigration-consulting.dk/om-os.html" />
+    <loc>https://immigration-consulting.dk/om-os</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://immigration-consulting.dk/om-os" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://immigration-consulting.dk/en/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://immigration-consulting.dk/om-os" />
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://immigration-consulting.dk/en/about.html</loc>
-    <xhtml:link rel="alternate" hreflang="da" href="https://immigration-consulting.dk/om-os.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://immigration-consulting.dk/en/about.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://immigration-consulting.dk/om-os.html" />
+    <loc>https://immigration-consulting.dk/en/about</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://immigration-consulting.dk/om-os" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://immigration-consulting.dk/en/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://immigration-consulting.dk/om-os" />
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://immigration-consulting.dk/kontakt.html</loc>
-    <xhtml:link rel="alternate" hreflang="da" href="https://immigration-consulting.dk/kontakt.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://immigration-consulting.dk/en/contact.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://immigration-consulting.dk/kontakt.html" />
+    <loc>https://immigration-consulting.dk/kontakt</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://immigration-consulting.dk/kontakt" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://immigration-consulting.dk/en/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://immigration-consulting.dk/kontakt" />
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://immigration-consulting.dk/en/contact.html</loc>
-    <xhtml:link rel="alternate" hreflang="da" href="https://immigration-consulting.dk/kontakt.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://immigration-consulting.dk/en/contact.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://immigration-consulting.dk/kontakt.html" />
+    <loc>https://immigration-consulting.dk/en/contact</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://immigration-consulting.dk/kontakt" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://immigration-consulting.dk/en/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://immigration-consulting.dk/kontakt" />
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
