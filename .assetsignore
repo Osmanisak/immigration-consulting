@@ -1,0 +1,10 @@
+**/.git/**
+.gitignore
+.assetsignore
+wrangler.jsonc
+worker.js
+netlify.toml
+**/README*
+**/.github/**
+**/.env*
+**/node_modules/**
