@@ -100,7 +100,7 @@ document.documentElement.classList.add('js');
   document.addEventListener('submit', async function(e){
     const form = e.target;
     if(!(form instanceof HTMLFormElement)) return;
-    if(!form.matches('[data-netlify][data-inline-success]')) return;
+    if(!form.matches('form[data-inline-success][method="POST"]')) return;
     e.preventDefault();
 
     const successBox = form.querySelector('.form-success');
