@@ -1,0 +1,16 @@
+{
+  "name": "immigration-consulting",
+  "compatibility_date": "2026-12-07",
+  "main": "worker.js",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "run_worker_first": [
+      "/api/contact"
+    ]
+  },
+  "observability": {
+    "enabled": false
+  }
+}
