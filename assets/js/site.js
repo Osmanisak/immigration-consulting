@@ -129,13 +129,15 @@ document.documentElement.classList.add('js');
     }
 
     if(submitBtn) submitBtn.disabled = true;
+    if(successBox) successBox.hidden = true;
     try{
-      const res = await fetch('/', {
+      const cloudflare = location.hostname.endsWith('.workers.dev');
+      const res = await fetch(cloudflare ? '/api/contact' : '/', {
         method: 'POST',
         headers: {'Content-Type': 'application/x-www-form-urlencoded'},
         body: encodeFormData(fd)
       });
-      if(res.ok){
+      if(res.ok && (!cloudflare || (await res.json()).ok === true)){
         document.dispatchEvent(new Event('ic:lead-success'));
         form.reset();
         if(successBox){
