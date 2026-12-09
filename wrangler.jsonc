@@ -30,5 +30,25 @@
         "period": 60
       }
     }
-  ]
+  ],
+  "previews": {
+    "ratelimits": [
+      {
+        "name": "CONTACT_IP_LIMIT",
+        "namespace_id": "2001",
+        "simple": {
+          "limit": 5,
+          "period": 60
+        }
+      },
+      {
+        "name": "CONTACT_EMAIL_LIMIT",
+        "namespace_id": "2002",
+        "simple": {
+          "limit": 2,
+          "period": 60
+        }
+      }
+    ]
+  }
 }
