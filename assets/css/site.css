@@ -500,3 +500,10 @@ em.accent{font-style:italic;color:var(--mint)}
   .js .reveal{opacity:1;transform:none}
   .anim-draw{stroke-dashoffset:0}
 }
+
+/* Final visual polish: decorative elements only. */
+.hero-dot{display:none}
+em.accent,.serif-accent,.hero h1 em,.benefit .num,.industry-num,.rule h3 .n{font-style:normal}
+.benefit:hover .benefit-icon{transform:none}
+.slider-nav[hidden],.slider-progress[hidden]{display:none}
+@media(min-width:521px) and (max-width:959px){.kv{grid-template-columns:minmax(0,1fr);gap:2px}.kv>div{min-width:0;overflow-wrap:anywhere}}
