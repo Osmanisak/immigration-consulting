@@ -168,12 +168,12 @@ document.documentElement.classList.add('js');
   }
   const panel=document.createElement('section');
   panel.setAttribute('aria-label',en?'Cookie preferences':'Cookieindstillinger');
-  panel.style.cssText='position:fixed;bottom:16px;left:16px;right:16px;max-width:560px;z-index:10000;background:#fff;color:#172d26;border:1px solid #b8c9bf;border-radius:12px;padding:20px;box-shadow:0 6px 30px #0003;font:inherit;max-height:85vh;overflow:auto';
-  const heading=document.createElement('h2'); heading.textContent=en?'Your cookie choices':'Dine cookievalg'; heading.style.cssText='font-size:20px;margin:0 0 8px';
-  const p=document.createElement('p'); p.textContent=en?'With your permission, we use Google Analytics to measure visits and successful contact requests. Google receives usage data and technical identifiers, not your form contents. Analytics cookies may last up to six months. You can refuse or withdraw consent at any time using Cookie settings. Your choice is stored locally for six months.':'Med dit samtykke bruger vi Google Analytics til at måle besøg og gennemførte kontaktformularer. Google modtager brugsdata og tekniske identifikatorer, ikke formularens indhold. Statistikcookies kan vare op til seks måneder. Du kan afvise eller trække samtykke tilbage via Cookieindstillinger. Dit valg gemmes lokalt i seks måneder.';
+  panel.style.cssText='position:fixed;bottom:16px;left:16px;right:16px;max-width:380px;box-sizing:border-box;z-index:10000;background:#fff;color:#172d26;border:1px solid #b8c9bf;border-radius:10px;padding:12px;box-shadow:0 4px 18px #0002;font:inherit;font-size:13px;line-height:1.4;max-height:60vh;overflow:auto';
+  const heading=document.createElement('h2'); heading.textContent=en?'Your cookie choices':'Dine cookievalg'; heading.style.cssText='font-size:16px;margin:0 0 5px';
+  const p=document.createElement('p'); p.textContent=en?'Google Analytics measures visits and contact requests with your consent. Google receives usage data and technical identifiers, not form contents. Cookies and your choice last up to six months. Withdraw consent via Cookie settings.':'Med dit samtykke måler Google Analytics besøg og henvendelser. Google modtager brugsdata og tekniske identifikatorer, ikke formularindhold. Cookies og dit valg gemmes i op til seks måneder. Træk samtykke tilbage via Cookieindstillinger.';
   const link=document.createElement('a'); link.href='https://policies.google.com/privacy'; link.textContent=en?'Google privacy information':'Googles privatlivspolitik'; link.target='_blank'; link.rel='noopener noreferrer';
-  const actions=document.createElement('div'); actions.style.cssText='display:flex;flex-wrap:wrap;gap:10px;margin-top:14px';
-  const button=(label)=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.style.cssText='font:inherit;background:#fff;color:#172d26;border:1px solid #315c49;border-radius:6px;padding:10px 14px;cursor:pointer';return b;};
+  const actions=document.createElement('div'); actions.style.cssText='display:flex;flex-wrap:wrap;gap:8px;margin-top:8px';
+  const button=(label)=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.style.cssText='font:inherit;background:#fff;color:#172d26;border:1px solid #315c49;border-radius:6px;padding:8px 10px;cursor:pointer';return b;};
   const yes=button(en?'Accept analytics':'Accepter statistik'), no=button(en?'Reject analytics':'Afvis statistik');
   const settings=button(en?'Cookie settings':'Cookieindstillinger');
   function choose(value){
