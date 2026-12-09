@@ -551,3 +551,55 @@ body{font-size:16px}
   .legal{font-size:15px}
   .form input:not([type=hidden]),.form textarea{font-size:16px}
 }
+
+
+/* Second visual refinement: business imagery leads, portraits support. */
+body{font-size:15px}
+.section{padding:clamp(54px,7vw,96px) 0}
+.section-head h2{font-size:clamp(28px,3.7vw,44px)}
+.section-head p,.lead,.page-hero p{font-size:16px}
+.hero h1{font-size:clamp(36px,5.5vw,67px)}
+.hero-intro{font-size:clamp(16px,1.4vw,18px)}
+.hero-facts{font-size:14px}
+.hero-visual{max-width:480px}
+.hero-frame{aspect-ratio:4/4.5}
+.page-hero h1{font-size:clamp(35px,4.9vw,60px)}
+.page-hero-img{width:100%;max-width:460px;justify-self:center;aspect-ratio:16/10}
+.industry{aspect-ratio:4/4.2}
+.card h3{font-size:20px}
+.card h4{font-size:17px}
+.benefit h3{font-size:22px}
+.service h3{font-size:26px}
+.services-3 .service h3,.services-3 .service h2{font-size:22px!important}
+.service-price{font-size:28px}
+.industry h3,.mini-step h3,.values .card h3{font-size:21px}
+.step h3{font-size:20px}
+.step p,.reasons p,.contact-points li{font-size:14px}
+.founder h2{font-size:clamp(27px,3.3vw,38px)}
+.founder-role{font-size:15px}
+.why-media--portrait{max-width:290px;justify-self:center;margin:0 auto 20px}
+.why-media--portrait .img-main{border-radius:20px 56px 20px 20px}
+.why-media--portrait .tag{font-size:13px;padding:10px 12px;right:8px;max-width:240px}
+.founder-portrait{max-width:230px;justify-self:center;border-radius:20px 20px 20px 56px}
+@media(min-width:860px){.founder{grid-template-columns:250px 1fr;gap:40px}}
+@media(min-width:960px){.why-grid:has(.why-media--portrait){grid-template-columns:minmax(290px,.7fr) 1.3fr;gap:48px}}
+.legal{font-size:14px;line-height:1.7;padding:clamp(32px,4vw,56px) 0}
+.legal .container{max-width:800px}
+.legal h2{font-size:clamp(19px,2.1vw,24px);margin:28px 0 9px}
+.legal h3{font-size:16px;margin:20px 0 7px}
+.legal table{font-size:13px}
+.legal th,.legal td{padding:8px 10px}
+.page-hero:has(+ .legal){padding-block:36px}
+.page-hero:has(+ .legal) h1{font-size:clamp(27px,3.4vw,40px)}
+.page-hero:has(+ .legal) p{font-size:14px}
+.rule,.notice,.authority-note,.fee-note{font-size:13px;line-height:1.65}
+.rule h3{font-size:15px}
+.site-footer nav[aria-label="Juridisk"],.site-footer nav[aria-label="Legal"]{font-size:13px}
+@media(max-width:759px){
+  body{font-size:16px}
+  .legal{font-size:14px}
+  .hero-visual{max-width:390px}
+  .why-media--portrait{max-width:250px}
+  .founder-portrait{max-width:210px}
+  .form input:not([type=hidden]),.form textarea{font-size:16px}
+}
