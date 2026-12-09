@@ -179,7 +179,7 @@ document.documentElement.classList.add('js');
   function choose(value){
     const wasLoaded=loaded; choice=value;
     try{localStorage.setItem(key,JSON.stringify({value,time:Date.now()}));}catch(e){}
-    panel.hidden=true; settings.focus();
+    panel.hidden=true; settings.focus({preventScroll:true});
     if(value==='yes') start();
     else {window['ga-disable-'+id]=true;cleanCookies();if(wasLoaded) location.reload();}
   }
