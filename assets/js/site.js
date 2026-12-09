@@ -71,6 +71,10 @@ document.documentElement.classList.add('js');
     };
     const update = () => {
       const max = track.scrollWidth - track.clientWidth;
+      const nav = root.querySelector('.slider-nav');
+      const progress = root.querySelector('.slider-progress');
+      if(nav) nav.hidden = max <= 4;
+      if(progress) progress.hidden = max <= 4;
       if(prev) prev.disabled = track.scrollLeft <= 4;
       if(next) next.disabled = track.scrollLeft >= max - 4;
       if(bar){
