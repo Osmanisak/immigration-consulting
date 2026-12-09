@@ -131,7 +131,8 @@ document.documentElement.classList.add('js');
     if(submitBtn) submitBtn.disabled = true;
     if(successBox) successBox.hidden = true;
     try{
-      const cloudflare = location.hostname.endsWith('.workers.dev');
+      const cloudflare = location.hostname.endsWith('.workers.dev') || ['immigration-consulting.dk','www.immigration-consulting.dk'].includes(location.hostname);
+      fd.set('language', isEn ? 'en' : 'da');
       const res = await fetch(cloudflare ? '/api/contact' : '/', {
         method: 'POST',
         headers: {'Content-Type': 'application/x-www-form-urlencoded'},
