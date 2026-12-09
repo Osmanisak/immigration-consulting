@@ -507,3 +507,6 @@ em.accent,.serif-accent,.hero h1 em,.benefit .num,.industry-num,.rule h3 .n{font
 .benefit:hover .benefit-icon{transform:none}
 .slider-nav[hidden],.slider-progress[hidden]{display:none}
 @media(min-width:521px) and (max-width:959px){.kv{grid-template-columns:minmax(0,1fr);gap:2px}.kv>div{min-width:0;overflow-wrap:anywhere}}
+
+/* Compact legal typography only */
+.legal{font-size:14px;line-height:1.7}.legal h2{font-size:clamp(20px,2.2vw,25px);margin:30px 0 10px}.legal h3{font-size:16px}.legal table{font-size:13px}.legal td small{overflow-wrap:anywhere}.page-hero:has(+ .legal) h1{font-size:clamp(28px,3.5vw,42px)}.page-hero:has(+ .legal) p{font-size:14px}.site-footer nav[aria-label="Juridisk"],.site-footer nav[aria-label="Legal"]{font-size:14px}
