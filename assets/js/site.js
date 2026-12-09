@@ -119,6 +119,7 @@ document.documentElement.classList.add('js');
         body: encodeFormData(fd)
       });
       if(res.ok){
+        document.dispatchEvent(new Event('ic:lead-success'));
         form.reset();
         if(successBox){
           successBox.hidden = false;
@@ -133,4 +134,63 @@ document.documentElement.classList.add('js');
       if(submitBtn) submitBtn.disabled = false;
     }
   }, {capture: true});
+})();
+
+/* Optional analytics: no Google requests before explicit consent. */
+(function(){
+  const id = 'G-BX0PVTF3NX', key = 'ic_analytics_consent_v1';
+  const en = document.documentElement.lang === 'en';
+  const production = ['immigration-consulting.dk','www.immigration-consulting.dk'].includes(location.hostname);
+  let choice = null, loaded = false;
+  try { const saved = JSON.parse(localStorage.getItem(key)); if(saved && Date.now() - saved.time < 180*86400000 && ['yes','no'].includes(saved.value)) choice = saved.value; } catch(e){}
+  window['ga-disable-'+id] = true;
+  function cleanCookies(){
+    document.cookie.split(';').forEach(part=>{
+      const name=part.split('=')[0].trim();
+      if(/^_ga(?:_|$)/.test(name)) ['', '; domain='+location.hostname, '; domain=.immigration-consulting.dk'].forEach(domain=>{
+        document.cookie=name+'=; Max-Age=0; path=/; SameSite=Lax'+domain;
+      });
+    });
+  }
+  function start(){
+    if(!production || choice !== 'yes' || loaded) return;
+    loaded=true; window['ga-disable-'+id]=false;
+    window.dataLayer=window.dataLayer||[];
+    window.gtag=function(){window.dataLayer.push(arguments);};
+    window.gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+    window.gtag('js',new Date());
+    const safePaths=['/','/index.html','/ydelser','/ydelser.html','/om-os','/om-os.html','/kontakt','/kontakt.html','/en/','/en/index.html','/en/services','/en/services.html','/en/about','/en/about.html','/en/contact','/en/contact.html'];
+    const safeUrl=location.origin+(safePaths.includes(location.pathname)?location.pathname:'/');
+    let ref=''; try { if(document.referrer) ref=new URL(document.referrer).origin+'/'; } catch(e){}
+    window.gtag('config',id,{send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false,page_location:safeUrl,page_referrer:ref, cookie_expires:15552000,cookie_update:false});
+    window.gtag('event','page_view',{page_location:safeUrl,page_referrer:ref});
+    const script=document.createElement('script'); script.async=true; script.src='https://www.googletagmanager.com/gtag/js?id='+id; script.referrerPolicy='no-referrer'; document.head.appendChild(script);
+  }
+  const panel=document.createElement('section');
+  panel.setAttribute('aria-label',en?'Cookie preferences':'Cookieindstillinger');
+  panel.style.cssText='position:fixed;bottom:16px;left:16px;right:16px;max-width:560px;z-index:10000;background:#fff;color:#172d26;border:1px solid #b8c9bf;border-radius:12px;padding:20px;box-shadow:0 6px 30px #0003;font:inherit;max-height:85vh;overflow:auto';
+  const heading=document.createElement('h2'); heading.textContent=en?'Your cookie choices':'Dine cookievalg'; heading.style.cssText='font-size:20px;margin:0 0 8px';
+  const p=document.createElement('p'); p.textContent=en?'With your permission, we use Google Analytics to measure visits and successful contact requests. Google receives usage data and technical identifiers, not your form contents. Analytics cookies may last up to six months. You can refuse or withdraw consent at any time using Cookie settings. Your choice is stored locally for six months.':'Med dit samtykke bruger vi Google Analytics til at måle besøg og gennemførte kontaktformularer. Google modtager brugsdata og tekniske identifikatorer, ikke formularens indhold. Statistikcookies kan vare op til seks måneder. Du kan afvise eller trække samtykke tilbage via Cookieindstillinger. Dit valg gemmes lokalt i seks måneder.';
+  const link=document.createElement('a'); link.href='https://policies.google.com/privacy'; link.textContent=en?'Google privacy information':'Googles privatlivspolitik'; link.target='_blank'; link.rel='noopener noreferrer';
+  const actions=document.createElement('div'); actions.style.cssText='display:flex;flex-wrap:wrap;gap:10px;margin-top:14px';
+  const button=(label)=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.style.cssText='font:inherit;background:#fff;color:#172d26;border:1px solid #315c49;border-radius:6px;padding:10px 14px;cursor:pointer';return b;};
+  const yes=button(en?'Accept analytics':'Accepter statistik'), no=button(en?'Reject analytics':'Afvis statistik');
+  const settings=button(en?'Cookie settings':'Cookieindstillinger');
+  function choose(value){
+    const wasLoaded=loaded; choice=value;
+    try{localStorage.setItem(key,JSON.stringify({value,time:Date.now()}));}catch(e){}
+    panel.hidden=true; settings.focus();
+    if(value==='yes') start();
+    else {window['ga-disable-'+id]=true;cleanCookies();if(wasLoaded) location.reload();}
+  }
+  yes.addEventListener('click',()=>choose('yes'));no.addEventListener('click',()=>choose('no'));
+  settings.addEventListener('click',()=>{panel.hidden=false;yes.focus();});
+  actions.append(yes,no);panel.append(heading,p,link,actions);
+  const footer=document.querySelector('.footer-bottom')||document.querySelector('footer')||document.body;
+  footer.appendChild(settings);document.body.appendChild(panel);panel.hidden=choice!==null;
+  if(choice==='yes') start(); else cleanCookies();
+  window.addEventListener('storage',e=>{if(e.key===key) location.reload();});
+  document.addEventListener('ic:lead-success',()=>{
+    if(production && choice==='yes' && loaded && typeof window.gtag==='function') window.gtag('event','generate_lead');
+  });
 })();
