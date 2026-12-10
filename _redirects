@@ -1,0 +1,9 @@
+# Redirect legacy HTML URLs to their canonical public pages.
+/index.html / 301
+/ydelser.html /ydelser 301
+/om-os.html /om-os 301
+/kontakt.html /kontakt 301
+/en/index.html /en/ 301
+/en/services.html /en/services 301
+/en/about.html /en/about 301
+/en/contact.html /en/contact 301
